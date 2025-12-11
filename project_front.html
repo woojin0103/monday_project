@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>멍냥이 도감 - AI 자동 분석기</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', sans-serif; transition: background-color 0.5s; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+        .animate-fade-in-up { animation: fadeInUp 0.5s ease-out forwards; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        .clickable-header { cursor: pointer; transition: all 0.2s; }
+        .clickable-header:hover { background-color: #f8fafc; }
+        .clickable-header.expanded { background-color: #f1f5f9; }
+        .arrow-icon { transition: transform 0.2s; }
+        .clickable-header.expanded .arrow-icon { transform: rotate(180deg); }
+
+        .dragover {
+            background-color: #eff6ff !important;
+            border-color: #3b82f6 !important;
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body id="main-body" class="bg-gradient-to-br from-slate-100 to-gray-200 min-h-screen flex items-center justify-center p-4 text-slate-800 transition-colors duration-700">
+
+    <div class="w-full max-w-xl bg-white/90 backdrop-blur-sm rounded-2xl shadow-2xl p-6 md:p-10 border border-white/50">
+
+        <header class="text-center mb-8">
+            <div id="header-icon" class="inline-block p-3 rounded-full bg-slate-100 mb-4 text-4xl shadow-sm transition-all duration-500">
+                🐾
+            </div>
+            <h1 id="main-title" class="text-3xl md:text-4xl font-extrabold text-slate-800 tracking-tight mb-2 transition-all">
+                AI 멍냥이 분석기
+            </h1>
+            <p id="sub-title" class="text-slate-500 text-sm md:text-base transition-all">
+                사진을 올려주세요! 강아지인지 고양이인지 <strong>자동으로 알아내서</strong> 분석합니다.
+                <br>
+                <span class="text-xs text-rose-500 font-medium mt-2 block">
+                    ※ 정확한 분석을 위해 <strong>한 마리만 나온 독사진</strong>을 올려주세요.
+                </span>
+            </p>
+        </header>
+
+        <div class="space-y-6">
+            <div id="image-drop-area" class="group border-2 border-dashed border-slate-300 rounded-xl p-8 h-64 flex flex-col justify-center items-center bg-slate-50 transition-all duration-300 cursor-pointer hover:border-blue-400 hover:bg-blue-50/50">
+                <div id="image-preview-container" class="w-full h-full flex flex-col justify-center items-center overflow-hidden relative">
+                    <img id="image-preview" src="" alt="Image Preview" class="absolute inset-0 w-full h-full object-contain rounded-lg shadow-sm hidden z-10 bg-white">
+
+                    <div id="placeholder-text" class="text-center z-0 pointer-events-none transition-opacity group-hover:opacity-70">
+                        <svg class="w-12 h-12 mx-auto text-slate-400 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        <p class="text-slate-500 font-medium">이미지를 드래그하거나 클릭하세요</p>
+                        <p class="text-slate-400 text-xs mt-1">JPG, PNG 지원</p>
+                    </div>
+                </div>
+            </div>
+
+            <input type="file" id="file-input" accept=".jpg, .jpeg, .png" class="hidden" />
+
+            <button id="predict-button" class="w-full py-3.5 px-4 bg-slate-700 hover:bg-slate-800 text-white font-bold rounded-xl transition-all duration-300 shadow-lg active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                자동 분석 시작하기
+            </button>
+        </div>
+
+        <div id="results-area" class="mt-10 pt-2 border-t border-slate-100">
+            <div id="status-message" class="text-center py-8 hidden animate-pulse">
+                <div class="inline-block w-8 h-8 border-4 border-slate-200 border-t-slate-600 rounded-full animate-spin mb-3"></div>
+                <p class="text-slate-600 font-medium">AI가 열심히 사진을 분석하고 있어요...</p>
+            </div>
+            <div id="prediction-result" class="hidden space-y-6"></div>
+            <div id="error-message" class="text-center py-4 px-6 rounded-xl bg-red-50 text-red-600 border border-red-100 hidden text-sm font-medium mt-4"></div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const fileInput = document.getElementById('file-input');
+            const predictButton = document.getElementById('predict-button');
+            const imagePreview = document.getElementById('image-preview');
+            const placeholderText = document.getElementById('placeholder-text');
+            const statusMessage = document.getElementById('status-message');
+            const predictionResult = document.getElementById('prediction-result');
+            const errorMessage = document.getElementById('error-message');
+            const dropArea = document.getElementById('image-drop-area');
+            const imagePreviewContainer = document.getElementById('image-preview-container');
+
+            // UI Elements to change Theme
+            const mainBody = document.getElementById('main-body');
+            const headerIcon = document.getElementById('header-icon');
+            const mainTitle = document.getElementById('main-title');
+
+            const API_URL = "http://127.0.0.1:8000/predict";
+            const MAX_RETRIES = 5;
+            const INITIAL_DELAY = 1000;
+
+            // --- Utility Functions ---
+            function hideAllMessages() {
+                statusMessage.classList.add('hidden');
+                predictionResult.classList.add('hidden');
+                errorMessage.classList.add('hidden');
+                predictionResult.innerHTML = '';
+            }
+            function showLoading() {
+                hideAllMessages();
+                statusMessage.classList.remove('hidden');
+                // 로딩 중엔 중립 테마
+                resetTheme();
+            }
+            function showError(message) {
+                hideAllMessages();
+                errorMessage.textContent = message;
+                errorMessage.classList.remove('hidden');
+            }
+
+            function resetTheme() {
+                mainBody.className = "bg-gradient-to-br from-slate-100 to-gray-200 min-h-screen flex items-center justify-center p-4 text-slate-800 transition-colors duration-700";
+                headerIcon.textContent = "🐾";
+                headerIcon.className = "inline-block p-3 rounded-full bg-slate-100 mb-4 text-4xl shadow-sm transition-all duration-500";
+                mainTitle.textContent = "AI 멍냥이 분석기";
+                predictButton.className = "w-full py-3.5 px-4 bg-slate-700 hover:bg-slate-800 text-white font-bold rounded-xl transition-all duration-300 shadow-lg active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed";
+            }
+
+            // [중요] 결과를 보고 테마를 바꾸는 함수
+            function updateTheme(species) {
+                if (species === 'dog') {
+                    // 강아지 테마 (파랑)
+                    mainBody.className = "bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen flex items-center justify-center p-4 text-slate-800 transition-colors duration-700";
+                    headerIcon.textContent = "🐶";
+                    headerIcon.className = "inline-block p-3 rounded-full bg-blue-100 mb-4 text-4xl shadow-sm transition-all duration-500";
+                    mainTitle.textContent = "강아지로 분석됨!";
+                    predictButton.className = "w-full py-3.5 px-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold rounded-xl transition-all duration-300 shadow-lg";
+                } else {
+                    // 고양이 테마 (보라/핑크)
+                    mainBody.className = "bg-gradient-to-br from-purple-50 to-pink-100 min-h-screen flex items-center justify-center p-4 text-slate-800 transition-colors duration-700";
+                    headerIcon.textContent = "🐱";
+                    headerIcon.className = "inline-block p-3 rounded-full bg-purple-100 mb-4 text-4xl shadow-sm transition-all duration-500";
+                    mainTitle.textContent = "고양이로 분석됨!";
+                    predictButton.className = "w-full py-3.5 px-4 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white font-bold rounded-xl transition-all duration-300 shadow-lg";
+                }
+            }
+
+            // Display Results
+            function showPrediction(data) {
+                hideAllMessages();
+                const results = data.results;
+                const species = data.species; // 백엔드에서 받은 종 정보 ('dog' or 'cat')
+
+                if (!results || results.length === 0) {
+                    showError("예측 결과를 받아오지 못했습니다.");
+                    return;
+                }
+
+                // 테마 업데이트 실행
+                updateTheme(species);
+
+                const top1 = results[0];
+                const API_ORIGIN = new URL(API_URL).origin;
+
+                let top1ImgSrc = top1.image_url;
+                if (top1ImgSrc && !top1ImgSrc.startsWith('http')) {
+                    top1ImgSrc = API_ORIGIN + top1ImgSrc;
+                }
+
+                const themeColor = species === 'dog' ? 'blue' : 'purple';
+                const subThemeColor = species === 'dog' ? 'indigo' : 'pink';
+
+                const top1ImageHtml = top1ImgSrc
+                    ? `<div class="relative w-full h-64 mb-6 rounded-xl overflow-hidden shadow-md bg-slate-50 border border-slate-200">
+                         <img src="${top1ImgSrc}" alt="${top1.name}" class="w-full h-full object-contain" referrerpolicy="no-referrer">
+                       </div>`
+                    : '';
+
+                let htmlOutput = `
+                    <div class="animate-fade-in-up">
+                        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-lg relative overflow-hidden">
+                            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-${themeColor}-500 to-${subThemeColor}-500"></div>
+
+                            <div class="flex justify-between items-end mb-4">
+                                <div>
+                                    <span class="text-sm font-bold text-${themeColor}-600 tracking-wide uppercase mb-1 block">가장 유력한 결과</span>
+                                    <h2 class="text-3xl font-black text-slate-800">${top1.name}</h2>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-2xl font-bold text-${themeColor}-600">${top1.probability}%</span>
+                                </div>
+                            </div>
+
+                            <div class="w-full bg-slate-100 rounded-full h-2.5 mb-6 overflow-hidden">
+                                <div class="bg-${themeColor}-600 h-2.5 rounded-full transition-all duration-1000 ease-out" style="width: 0%" id="progress-bar"></div>
+                            </div>
+
+                            ${top1ImageHtml}
+
+                            <div class="space-y-4">
+                                <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-1">성격</span>
+                                    <p class="text-slate-700 leading-relaxed">${top1.personality}</p>
+                                </div>
+                                <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                    <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-1">특징</span>
+                                    <p class="text-slate-700 leading-relaxed">${top1.features}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                if (results.length > 1) {
+                    htmlOutput += `<div class="mt-8 animate-fade-in-up" style="animation-delay: 0.2s;">
+                        <h3 class="text-lg font-bold text-slate-700 mb-3 flex items-center">
+                            <span class="mr-2">🧐</span> 다른 후보들
+                        </h3>
+                        <div class="space-y-3">`;
+
+                    for (let i = 1; i < results.length; i++) {
+                        const other = results[i];
+                        let otherImgSrc = other.image_url;
+                        if (otherImgSrc && !otherImgSrc.startsWith('http')) {
+                            otherImgSrc = API_ORIGIN + otherImgSrc;
+                        }
+
+                        const otherImageHtml = otherImgSrc
+                            ? `<div class="w-full h-48 bg-slate-50 rounded-md mb-3 border border-slate-100 flex items-center justify-center">
+                                 <img src="${otherImgSrc}" alt="${other.name}" class="w-full h-full object-contain rounded-md" referrerpolicy="no-referrer">
+                               </div>`
+                            : '';
+
+                        htmlOutput += `
+                            <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                                <div id="result-header-${i}" class="clickable-header flex justify-between items-center p-4">
+                                    <div class="flex items-center space-x-3">
+                                        <div class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-xs font-bold text-slate-500 border border-slate-200">${i + 1}</div>
+                                        <span class="font-bold text-slate-700">${other.name}</span>
+                                    </div>
+                                    <div class="flex items-center space-x-3">
+                                        <span class="text-sm font-semibold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">${other.probability}%</span>
+                                        <svg class="arrow-icon w-5 h-5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                                    </div>
+                                </div>
+                                <div id="result-details-${i}" class="hidden bg-slate-50 p-5 border-t border-slate-100 text-sm">
+                                    ${otherImageHtml}
+                                    <div class="space-y-2">
+                                        <p><span class="font-semibold text-slate-500">성격:</span> ${other.personality}</p>
+                                        <p><span class="font-semibold text-slate-500">특징:</span> ${other.features}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                    }
+                    htmlOutput += `</div></div>`;
+                }
+
+                predictionResult.innerHTML = htmlOutput;
+                predictionResult.classList.remove('hidden');
+
+                setTimeout(() => {
+                    const bar = document.getElementById('progress-bar');
+                    if(bar) bar.style.width = `${top1.probability}%`;
+                }, 100);
+
+                for (let i = 1; i < results.length; i++) {
+                    const header = document.getElementById(`result-header-${i}`);
+                    const details = document.getElementById(`result-details-${i}`);
+                    if (header && details) {
+                        header.addEventListener('click', () => {
+                            details.classList.toggle('hidden');
+                            header.classList.toggle('expanded');
+                        });
+                    }
+                }
+            }
+
+            function handleFile(file) {
+                hideAllMessages();
+                // 파일 재선택 시 테마 초기화
+                resetTheme();
+                if (file) {
+                    if (!['image/jpeg', 'image/png'].includes(file.type)) {
+                        showError("JPG 또는 PNG 파일만 지원됩니다.");
+                        return;
+                    }
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        imagePreview.src = e.target.result;
+                        imagePreview.classList.remove('hidden');
+                        placeholderText.classList.add('hidden');
+                        runPrediction(file);
+                    };
+                    reader.onerror = () => showError("파일을 읽는 중 오류가 발생했습니다.");
+                    reader.readAsDataURL(file);
+                    const dataTransfer = new DataTransfer();
+                    dataTransfer.items.add(file);
+                    fileInput.files = dataTransfer.files;
+                    predictButton.disabled = false;
+                }
+            }
+
+            async function runPrediction(file) {
+                if (!file) return;
+                showLoading();
+                predictButton.disabled = true;
+
+                try {
+                    const formData = new FormData();
+                    formData.append("file", file);
+                    // species 파라미터 전송 부분 삭제됨 (자동 감지이므로)
+
+                    const response = await fetchWithRetry(API_URL, {
+                        method: 'POST',
+                        body: formData,
+                    }, MAX_RETRIES);
+
+                    if (!response.ok) {
+                        const errorData = await response.json();
+                        throw new Error(errorData.detail || `상태 코드 ${response.status}`);
+                    }
+
+                    const data = await response.json();
+                    if (data.error) {
+                        showError(data.error);
+                    } else if (data.results) {
+                        showPrediction(data);
+                    } else {
+                        showError("알 수 없는 응답 형식입니다.");
+                    }
+                } catch (error) {
+                    console.error(error);
+                    showError("분석 실패: " + error.message);
+                } finally {
+                    predictButton.disabled = false;
+                }
+            }
+
+            async function fetchWithRetry(url, options, retries) {
+                for (let i = 0; i < retries; i++) {
+                    try {
+                        const response = await fetch(url, options);
+                        if (response.ok || response.status < 500) return response;
+                        throw new Error(`서버 오류 (${response.status})`);
+                    } catch (error) {
+                        if (i === retries - 1) throw error;
+                        await new Promise(r => setTimeout(r, INITIAL_DELAY * (2 ** i)));
+                    }
+                }
+            }
+
+            fileInput.addEventListener('change', (e) => handleFile(e.target.files[0]));
+            imagePreviewContainer.addEventListener('click', () => fileInput.click());
+            dropArea.addEventListener('dragover', (e) => { e.preventDefault(); dropArea.classList.add('dragover'); });
+            dropArea.addEventListener('dragleave', () => { dropArea.classList.remove('dragover'); });
+            dropArea.addEventListener('drop', (e) => { e.preventDefault(); dropArea.classList.remove('dragover'); handleFile(e.dataTransfer.files[0]); });
+            predictButton.addEventListener('click', () => { if(fileInput.files[0]) runPrediction(fileInput.files[0]); });
+        });
+    </script>
+</body>
+</html>

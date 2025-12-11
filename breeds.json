@@ -1,0 +1,734 @@
+{
+    "golden_retriever": {
+        "name": "골든 리트리버",
+        "personality": "친근함, 지적임, 신뢰할 수 있음, 온순함",
+        "features": "황금색의 중간 길이 털, '웃는' 표정, 튼튼한 체격",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg/640px-Golden_Retriever_Dukedestiny01_drvd.jpg"
+    },
+    "labrador_retriever": {
+        "name": "래브라도 리트리버",
+        "personality": "외향적, 활동적, 사람을 잘 따름, 똑똑함",
+        "features": "짧고 빽빽한 털 (검정, 노랑, 초코), '수달 꼬리'",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Yellow_Labrador_Retriever_2.jpg/640px-Yellow_Labrador_Retriever_2.jpg"
+    },
+    "german_shepherd": {
+        "name": "저먼 셰퍼드",
+        "personality": "자신감 넘침, 용감함, 매우 똑똑함, 충성심 강함",
+        "features": "검은색과 황갈색의 털, 뾰족한 귀, 근육질 몸매",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/German_Shepherd_-_DSC_0346_%2810096362833%29.jpg/640px-German_Shepherd_-_DSC_0346_%2810096362833%29.jpg"
+    },
+    "rottweiler": {
+        "name": "로트와일러",
+        "personality": "충성스러움, 자신감 넘침, 보호 본능 강함",
+        "features": "다부진 체격, 검은색 털과 황갈색 반점",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/%2802%29_Rottweiler_5829556625_cd02c33eef_o.jpg/640px-%2802%29_Rottweiler_5829556625_cd02c33eef_o.jpg"
+    },
+    "beagle": {
+        "name": "비글",
+        "personality": "호기심 많음, 쾌활함, 사교적, 식탐 많음",
+        "features": "크고 축 처진 귀, 다양한 색상 (삼색, 이색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Beagle_on_a_leash.jpg/640px-Beagle_on_a_leash.jpg"
+    },
+    "french_bulldog": {
+        "name": "프렌치 불독",
+        "personality": "장난기 많음, 애정 많음, 적응력 좋음, 조용함",
+        "features": "'박쥐 귀', 땅딸막한 체구, 짧고 눌린 코",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Hund_2H1A4842WI.jpg/640px-Hund_2H1A4842WI.jpg"
+    },
+    "dachshund": {
+        "name": "닥스훈트",
+        "personality": "용감함, 고집 셈, 장난기 많음, 활발함",
+        "features": "긴 허리와 짧은 다리, 다양한 털 종류 (단모, 장모, 강모)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/MiniDachshund1_wb.jpg/640px-MiniDachshund1_wb.jpg"
+    },
+    "yorkshire_terrier": {
+        "name": "요크셔 테리어",
+        "personality": "활기참, 용감함, 애정 많음, 고집 있음",
+        "features": "작은 체구, 비단결 같은 긴 털 (청회색과 황갈색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/BiewerH%C3%BCndin.jpg/640px-BiewerH%C3%BCndin.jpg"
+    },
+    "boxer": {
+        "name": "복서",
+        "personality": "활기 넘침, 장난기 많음, 충성스러움, 영리함",
+        "features": "근육질 체형, 짧은 주둥이, 매끈한 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Boxer_female_brown.jpg/640px-Boxer_female_brown.jpg"
+    },
+    "shih-tzu": {
+        "name": "시츄",
+        "personality": "애정 많음, 외향적, 장난기 많음, 느긋함",
+        "features": "긴 털, 짧은 주둥이, '국화꽃' 같은 얼굴",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Black_and_White_Shih_Tzu.jpg/640px-Black_and_White_Shih_Tzu.jpg"
+    },
+    "siberian_husky": {
+        "name": "시베리안 허스키",
+        "personality": "활동적, 사교적, 장난기 많음, 고집 셈 (독립적)",
+        "features": "늑대와 닮은 외모, 빽빽한 이중모, 푸른 눈 또는 오드아이",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Siberian-husky-1291343_1920.jpg/640px-Siberian-husky-1291343_1920.jpg"
+    },
+    "chihuahua": {
+        "name": "치와와",
+        "personality": "용감함, 활기참, 충성심 강함, 애교 많음",
+        "features": "매우 작은 체구, '사과 머리' 또는 '사슴 머리'",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Chihuahua1_bvdb.jpg/640px-Chihuahua1_bvdb.jpg"
+    },
+    "pomeranian": {
+        "name": "포메라니안",
+        "personality": "활발함, 호기심 많음, 영리함, 경계심 있음",
+        "features": "풍성하고 푹신한 털, 여우를 닮은 얼굴",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Pomeranian_orange-sable_Coco.jpg/640px-Pomeranian_orange-sable_Coco.jpg"
+    },
+    "doberman": {
+        "name": "도베르만 핀셔",
+        "personality": "충성심 강함, 영리함, 용감함, 경계심 강함",
+        "features": "탄탄한 근육질, 매끄러운 털, 날렵한 외모",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Dobermann_Father-and-son.jpg/640px-Dobermann_Father-and-son.jpg"
+    },
+    "maltese_dog": {
+        "name": "말티즈",
+        "personality": "활발함, 애정이 많음, 장난기 많음, 응석받이",
+        "features": "길고 하얀 비단결 같은 털, 검은 코와 눈",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Dog-1123016_960_720.jpg/640px-Dog-1123016_960_720.jpg"
+    },
+    "cocker_spaniel": {
+        "name": "코커 스패니얼",
+        "personality": "다정함, 쾌활함, 영리함, 훈련 용이",
+        "features": "길고 부드러운 귀, 아름다운 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Zahir_the_English_Cocker_Spaniel.jpg/640px-Zahir_the_English_Cocker_Spaniel.jpg"
+    },
+    "australian_terrier": {
+        "name": "오스트레일리안 테리어",
+        "personality": "활기참, 용감함, 지능적임, 충성심",
+        "features": "작은 체구, 거친 털, 뾰족한 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Australian_Terrier_002_U.jpg/640px-Australian_Terrier_002_U.jpg"
+    },
+    "border_collie": {
+        "name": "보더 콜리",
+        "personality": "매우 지능적임 (최고 수준), 활동적, 일하는 것을 좋아함",
+        "features": "날렵한 체형, '응시하는(staring)' 눈빛",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/BorderCol4.jpg/640px-BorderCol4.jpg"
+    },
+    "samoyed": {
+        "name": "사모예드",
+        "personality": "친근함, 온순함, 장난기 많음, 사교적",
+        "features": "'사모예드 스마일', 풍성한 하얀 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Samoyed_dog_two_year_old_female_dllu.jpg/640px-Samoyed_dog_two_year_old_female_dllu.jpg"
+    },
+    "dalmatian": {
+        "name": "달마시안",
+        "personality": "활기 넘침, 장난기 많음, 충성스러움, 예민함",
+        "features": "독특한 검은색 또는 갈색 반점, 근육질 체형",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Dalmatien.jpg/640px-Dalmatien.jpg"
+    },
+    "great_dane": {
+        "name": "그레이트 데인",
+        "personality": "온순함, 친근함, 인내심 많음, '온순한 거인'",
+        "features": "매우 큰 체구, 짧고 매끄러운 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Great_Dane_black_male.jpg/640px-Great_Dane_black_male.jpg"
+    },
+    "affenpinscher": {
+        "name": "아펜핀셔",
+        "personality": "자신감 넘침, 호기심 많음, 완고함, 충성심",
+        "features": "원숭이와 닮은 얼굴, 작고 다부진 체격, 거친 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Affenpinscher.jpg/640px-Affenpinscher.jpg"
+    },
+    "afghan_hound": {
+        "name": "아프간 하운드",
+        "personality": "독립적, 위엄 있음, 내성적일 수 있음, 충성심",
+        "features": "길고 비단결 같은 털, 귀족적인 외모, 뾰족한 주둥이",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Afghan_Hound_in_Tallinn.JPG/640px-Afghan_Hound_in_Tallinn.JPG"
+    },
+    "african_hunting_dog": {
+        "name": "아프리카들개 (리카온)",
+        "personality": "매우 사회적 (무리 생활), 협동적, 지칠 줄 모르는 체력",
+        "features": "독특한 얼룩무늬 털, 크고 둥근 귀, 야생 견종",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/African_wild_dog_%28Lycaon_pictus_pictus%29.jpg/640px-African_wild_dog_%28Lycaon_pictus_pictus%29.jpg"
+    },
+    "airedale": {
+        "name": "에어데일 테리어",
+        "personality": "총명함, 활기 넘침, 용감함, '테리어의 왕'",
+        "features": "크고 튼튼한 테리어, 곱슬한 털 (검은색과 황갈색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Airedale_Terrier_Fond_Blanc.jpg/640px-Airedale_Terrier_Fond_Blanc.jpg"
+    },
+    "american_staffordshire_terrier": {
+        "name": "아메리칸 스태퍼드셔 테리어",
+        "personality": "자신감, 용감함, 애정 많음, 충성심",
+        "features": "근육질의 다부진 체격, 짧고 빽빽한 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/AmstaffGermiona174.jpg/640px-AmstaffGermiona174.jpg"
+    },
+    "appenzeller": {
+        "name": "아펜젤러",
+        "personality": "활기 넘침, 지능적, 자신감, 충성심",
+        "features": "삼색 털, 말린 꼬리, 스위스 산악견",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Appenzeller_-_Frodo.jpg/640px-Appenzeller_-_Frodo.jpg"
+    },
+    "basenji": {
+        "name": "바센지",
+        "personality": "짖지 않음 (요들 소리), 깔끔함 (고양이 같음), 독립적",
+        "features": "주름진 이마, 꼬불꼬불 말린 꼬리, 짧은 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Basenji_Profile_%28loosercrop%29.jpg/640px-Basenji_Profile_%28loosercrop%29.jpg"
+    },
+    "basset": {
+        "name": "바셋 하운드",
+        "personality": "느긋함, 온순함, 고집 셈, 후각 뛰어남",
+        "features": "길고 축 처진 귀, 짧은 다리, 긴 몸",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Basset_Art%C3%A9sien_Normand_Fond_Blanc.jpg/640px-Basset_Art%C3%A9sien_Normand_Fond_Blanc.jpg"
+    },
+    "bedlington_terrier": {
+        "name": "베들링턴 테리어",
+        "personality": "온화함, 애정 많음, 활기참, 훈련 가능",
+        "features": "양과 닮은 외모, 곱슬곱슬한 털, 아치형 등",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Bedlington_terrier.jpeg/640px-Bedlington_terrier.jpeg"
+    },
+    "bernese_mountain_dog": {
+        "name": "버니즈 마운틴 도그",
+        "personality": "온순함, 자신감, 애정 많음, 가족적",
+        "features": "크고 튼튼함, 삼색(검정, 흰색, 녹)의 긴 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/3-BerneseMountainDogInGrass.jpg/640px-3-BerneseMountainDogInGrass.jpg"
+    },
+    "black-and-tan_coonhound": {
+        "name": "블랙 앤 탄 쿤하운드",
+        "personality": "외향적, 사교적, 고집 있음, 뛰어난 후각",
+        "features": "검은색과 황갈색 털, 길고 축 처진 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Black_And_Tan_Coonhound_Fond_Blanc.jpg/640px-Black_And_Tan_Coonhound_Fond_Blanc.jpg"
+    },
+    "blenheim_spaniel": {
+        "name": "블렌하임 스패니얼 (킹 찰스 스패니얼)",
+        "personality": "애정 많음, 사교적, 온순함, 적응력 좋음",
+        "features": "둥근 돔형 머리, 짧은 코, 비단결 털 (밤색과 흰색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/King_Charles_Spaniel_Blenheim_1.jpg/640px-King_Charles_Spaniel_Blenheim_1.jpg"
+    },
+    "bloodhound": {
+        "name": "블러드하운드",
+        "personality": "온순함, 고집 셈, 후각이 가장 뛰어남, 느긋함",
+        "features": "주름진 얼굴, 매우 길고 축 처진 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Perro_de_San_Huberto.jpg/640px-Perro_de_San_Huberto.jpg"
+    },
+    "bluetick": {
+        "name": "블루틱 쿤하운드",
+        "personality": "총명함, 헌신적, 끈기 있음, 뛰어난 후각",
+        "features": "푸른빛의 얼룩덜룩한 털 무늬, 사냥개",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BluetickCoonhound.jpg/640px-BluetickCoonhound.jpg"
+    },
+    "border_terrier": {
+        "name": "보더 테리어",
+        "personality": "활기참, 애정 많음, 용감함, 지능적",
+        "features": "수달 닮은 머리, 거친 털, 작은 체구",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Border_Terrier.jpg/640px-Border_Terrier.jpg"
+    },
+    "borzoi": {
+        "name": "보르조이",
+        "personality": "조용함, 위엄 있음, 독립적, 빠름",
+        "features": "길고 비단결 같은 털, 귀족적 외모, 좁고 긴 주둥이",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Borzoi_female.jpg/640px-Borzoi_female.jpg"
+    },
+    "boston_bull": {
+        "name": "보스턴 불 (보스턴 테리어)",
+        "personality": "총명함, 친근함, 활기참, '미국의 신사'",
+        "features": "턱시도를 입은 듯한 털 (검은색과 흰색), 짧은 코, 쫑긋 선 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/BOSTON_TERRIER%2C_Ving%C3%A5rdens_Essi_von_Richards_%2823995273800%29.2.jpg/640px-BOSTON_TERRIER%2C_Ving%C3%A5rdens_Essi_von_Richards_%2823995273800%29.2.jpg"
+    },
+    "bouvier_des_flandres": {
+        "name": "부비에 데 플랑드르",
+        "personality": "충성심, 용감함, 지능적, 보호 본능",
+        "features": "크고 튼튼함, 거칠고 빽빽한 털, 수염과 턱수염",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Bouvier.JPG/640px-Bouvier.JPG"
+    },
+    "brabancon_griffon": {
+        "name": "브라반송 그리폰",
+        "personality": "총명함, 호기심 많음, 애정 많음, 표현 풍부",
+        "features": "짧은 코, 큰 눈, (짧은 털 타입의 그리폰)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Petit_Braban%C3%A7on_Fond_Blanc.jpg/640px-Petit_Braban%C3%A7on_Fond_Blanc.jpg"
+    },
+    "briard": {
+        "name": "브리아드",
+        "personality": "충성심, 지능적, 용감함, 보호 본능",
+        "features": "길고 물결치는 털 (눈을 덮음), 튼튼한 체격",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Briard_fauve.JPG/640px-Briard_fauve.JPG"
+    },
+    "brittany_spaniel": {
+        "name": "브리트니 스패니얼",
+        "personality": "총명함, 활기참, 훈련 용이, 사냥 본능",
+        "features": "주황색/간색과 흰색 털, 꼬리가 짧거나 없음",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Epagneul_Breton.jpg/640px-Epagneul_Breton.jpg"
+    },
+    "bull_mastiff": {
+        "name": "불마스티프",
+        "personality": "용감함, 충성심, 애정 많음, 보호 본능 강함",
+        "features": "크고 근육질, 짧은 주둥이, 주름진 얼굴",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bullmastiff_in_Riga_4.JPG/640px-Bullmastiff_in_Riga_4.JPG"
+    },
+    "cairn": {
+        "name": "케언 테리어",
+        "personality": "활기참, 호기심 많음, 용감함, 독립적",
+        "features": "작은 체구, 거친 털, 뾰족한 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Cairn_Terrier_Fond_Blanc.jpg/640px-Cairn_Terrier_Fond_Blanc.jpg"
+    },
+    "cardigan": {
+        "name": "카디건 웰시 코기",
+        "personality": "충성심, 지능적, 애정 많음, 경계심",
+        "features": "긴 꼬리 (여우 꼬리), 짧은 다리, 긴 몸",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Cardigan_Welsh_Corgi%2C_Profile.png/640px-Cardigan_Welsh_Corgi%2C_Profile.png"
+    },
+    "chesapeake_bay_retriever": {
+        "name": "체서피크 베이 리트리버",
+        "personality": "총명함, 용감함, 활동적, 방수 능력 뛰어남",
+        "features": "곱슬거리는 방수 털 (갈색 계열), 튼튼한 체격",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Chesapeake_Bay_Retriever1.jpg/640px-Chesapeake_Bay_Retriever1.jpg"
+    },
+    "chow": {
+        "name": "차우차우",
+        "personality": "독립적, 위엄 있음, 내성적, 충성심",
+        "features": "사자 같은 털, 파란색/검은색 혀, 찡그린 표정",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Chow-chow_in_Tallinn.JPG/640px-Chow-chow_in_Tallinn.JPG"
+    },
+    "clumber": {
+        "name": "클럼버 스패니얼",
+        "personality": "느긋함, 온순함, 충성심, 고집 있음",
+        "features": "크고 육중한 몸, 짧은 다리, 빽빽한 흰색 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Clumber_spaniel_rybnik_kamien_pppl.jpg/640px-Clumber_spaniel_rybnik_kamien_pppl.jpg"
+    },
+    "collie": {
+        "name": "콜리",
+        "personality": "총명함, 충성심, 온화함, 보호 본능",
+        "features": "길고 풍성한 털, 좁고 긴 주둥이, ('래시'로 유명)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/1Dog-rough-collie-portrait.jpg/640px-1Dog-rough-collie-portrait.jpg"
+    },
+    "curly-coated_retriever": {
+        "name": "컬리 코티드 리트리버",
+        "personality": "총명함, 활기참, 자신감, 충성심",
+        "features": "매우 곱슬곱슬한 방수 털, 리트리버 중 가장 큼",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Curly_Coated_Retriever.jpg/640px-Curly_Coated_Retriever.jpg"
+    },
+    "dandie_dinmont": {
+        "name": "댄디 딘몬트 테리어",
+        "personality": "독립적, 총명함, 애정 많음, 용감함",
+        "features": "긴 몸과 짧은 다리, 머리 위 솜털(Topknot)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dandie_Dinmont_Terrier_600.jpg/640px-Dandie_Dinmont_Terrier_600.jpg"
+    },
+    "dhole": {
+        "name": "돌 (아시아들개)",
+        "personality": "사회적 (무리 생활), 뛰어난 사냥꾼, 야생 견종",
+        "features": "붉은빛 털, 짖는 소리가 독특함 (휘파람 소리)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dhole_%28Asiatic_wild_dog%29_cropped.jpg/640px-Dhole_%28Asiatic_wild_dog%29_cropped.jpg"
+    },
+    "dingo": {
+        "name": "딩고",
+        "personality": "독립적, 영리함, 경계심 강함, 야생 견종",
+        "features": "오스트레일리아 야생 개, 뾰족한 귀, 날렵한 체형",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Dingo_Side.JPG/640px-Dingo_Side.JPG"
+    },
+    "english_foxhound": {
+        "name": "잉글리시 폭스하운드",
+        "personality": "활기참, 사교적 (무리 생활), 끈기 있음, 독립적",
+        "features": "튼튼한 체격, 짧은 털, 사냥개",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/English_Foxhound.jpg/640px-English_Foxhound.jpg"
+    },
+    "english_setter": {
+        "name": "잉글리시 세터",
+        "personality": "친근함, 활기참, 온순함, 사냥 본능",
+        "features": "긴 털 (깃털 같음), 점박이 무늬 (Belton)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/English_Setter_in_Tallinn_3.JPG/640px-English_Setter_in_Tallinn_3.JPG"
+    },
+    "english_springer": {
+        "name": "잉글리시 스프링어 스패니얼",
+        "personality": "친근함, 활기참, 훈련 용이, 순종적",
+        "features": "길고 축 처진 귀, 깃털 같은 털, 사냥개",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/English-Springer-Spaniel.jpg/640px-English-Springer-Spaniel.jpg"
+    },
+    "entlebucher": {
+        "name": "엔틀부커",
+        "personality": "활기참, 총명함, 충성심, 자신감",
+        "features": "스위스 산악견, 삼색 털, 짧은 꼬리",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Entlebucher.jpg/640px-Entlebucher.jpg"
+    },
+    "eskimo_dog": {
+        "name": "에스키모 도그 (아메리칸 에스키모)",
+        "personality": "총명함, 활기참, 경계심, 장난기 많음",
+        "features": "풍성한 흰색 털, 스피츠 타입, 검은 눈/코/입술",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/American_Eskimo_Dog_1.jpg/640px-American_Eskimo_Dog_1.jpg"
+    },
+    "german_short-haired_pointer": {
+        "name": "저먼 쇼트헤어드 포인터",
+        "personality": "활기 넘침, 총명함, 훈련 용이, 애정 많음",
+        "features": "짧고 빽빽한 털 (간색 또는 점박이), 만능 사냥개",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/GermanPointerShort-brownspeckled4.jpg/640px-GermanPointerShort-brownspeckled4.jpg"
+    },
+    "giant_schnauzer": {
+        "name": "자이언트 슈나우저",
+        "personality": "충성심, 총명함, 용감함, 보호 본능",
+        "features": "크고 튼튼함, 거친 털, 긴 수염과 눈썹",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Stablemaster%27s_NORTHERN_HOPE%28Poznan2006%29.jpg/640px-Stablemaster%27s_NORTHERN_HOPE%28Poznan2006%29.jpg"
+    },
+    "gordon_setter": {
+        "name": "고든 세터",
+        "personality": "충성심, 활기참, 총명함, 사냥 본능",
+        "features": "검은색과 황갈색의 비단결 털, 세터 중 가장 큼",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Orrvilas_enska_w800px.jpg/640px-Orrvilas_enska_w800px.jpg"
+    },
+    "great_pyrenees": {
+        "name": "그레이트 피레니즈",
+        "personality": "온순함, 용감함, 보호 본능, 독립적",
+        "features": "크고 튼튼함, 풍성한 흰색 이중모",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Great_Pyrenees_Mountain_Dog.jpg/640px-Great_Pyrenees_Mountain_Dog.jpg"
+    },
+    "greater_swiss_mountain_dog": {
+        "name": "그레이터 스위스 마운틴 도그",
+        "personality": "충성심, 온순함, 튼튼함, 가족적",
+        "features": "크고 근육질, 삼색의 짧은 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Greater_Swiss_Mountain_Dog_2018_%282%29.jpg/640px-Greater_Swiss_Mountain_Dog_2018_%282%29.jpg"
+    },
+    "groenendael": {
+        "name": "그로넨달 (벨지안 셰퍼드)",
+        "personality": "총명함, 충성심, 보호 본능, 활기참",
+        "features": "풍성한 검은색 장모, 셰퍼드와 유사한 체형",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/European_Groenendael_male.jpg/640px-European_Groenendael_male.jpg"
+    },
+    "ibizan_hound": {
+        "name": "이비전 하운드",
+        "personality": "총명함, 활기참, 독립적, 뛰어난 점프력",
+        "features": "날렵하고 우아함, 큰 쫑긋 귀, 짧은 털 또는 거친 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Podenco_z_ibizy_645.jpg/640px-Podenco_z_ibizy_645.jpg"
+    },
+    "irish_setter": {
+        "name": "아이리시 세터",
+        "personality": "활기 넘침, 외향적, 장난기 많음, 총명함",
+        "features": "아름다운 적갈색(마호가니)의 긴 털",
+       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Can_Setter_dog_GFDL.jpg/640px-Can_Setter_dog_GFDL.jpg"
+    },
+    "irish_terrier": {
+        "name": "아이리시 테리어",
+        "personality": "용감함, 활기참, 충성심, 고집 있음",
+        "features": "거친 붉은색 털, '감히(Daredevil)'라는 별명",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Irish_Terrier_CR.jpg/640px-Irish_Terrier_CR.jpg"
+    },
+    "irish_water_spaniel": {
+        "name": "아이리시 워터 스패니얼",
+        "personality": "총명함, 활기참, 장난기 많음, 방수 능력",
+        "features": "곱슬거리는 방수 털 (간색), 꼬리 부분만 털이 짧음",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Ierse_Water_Spaniel.jpg/640px-Ierse_Water_Spaniel.jpg"
+    },
+    "irish_wolfhound": {
+        "name": "아이리시 울프하운드",
+        "personality": "온순함, 위엄 있음, 인내심, '온순한 거인'",
+        "features": "세계에서 가장 키가 큰 견종, 거친 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/%282%29_Irish_Wolfhound_4.jpg/640px-%282%29_Irish_Wolfhound_4.jpg"
+    },
+    "italian_greyhound": {
+        "name": "이탈리안 그레이하운드",
+        "personality": "애정 많음, 민감함, 활기참, 장난기",
+        "features": "매우 날씬하고 우아함, 짧고 매끄러운 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/ItalianGreyhound.jpg/640px-ItalianGreyhound.jpg"
+    },
+    "japanese_spaniel": {
+        "name": "재패니즈 스패니얼 (재패니즈 친)",
+        "personality": "애정 많음, 총명함, 깔끔함 (고양이 같음), 매력적",
+        "features": "짧은 코, 큰 눈, 풍성하고 비단결 같은 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Japanese_Chin_aka_Japanese_Spaniel.jpg/640px-Japanese_Chin_aka_Japanese_Spaniel.jpg"
+    },
+    "keeshond": {
+        "name": "키스혼드",
+        "personality": "친근함, 활기참, 총명함, 경계심 (잘 짖음)",
+        "features": "풍성한 이중모 (회색/검은색), '안경' 쓴 듯한 무늬",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Keeshond_Majic_standing_cropped.jpg/640px-Keeshond_Majic_standing_cropped.jpg"
+    },
+    "kelpie": {
+        "name": "켈피 (오스트레일리안 켈피)",
+        "personality": "매우 총명함, 지칠 줄 모르는 체력, 충성심, 일꾼",
+        "features": "중형견, 짧은 털, 양치기 개",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Australian_Kelpie_liver_%26_tan_3.jpg/640px-Australian_Kelpie_liver_%26_tan_3.jpg"
+    },
+    "kerry_blue_terrier": {
+        "name": "케리 블루 테리어",
+        "personality": "총명함, 활기참, 고집 셈, 충성심",
+        "features": "푸른빛의 곱슬거리는 털 (태어날 땐 검은색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Kerry_Blue_Terrier.jpg/640px-Kerry_Blue_Terrier.jpg"
+    },
+    "komondor": {
+        "name": "코몬도르",
+        "personality": "용감함, 보호 본능, 독립적, 충성심",
+        "features": "'대걸레' 같은 긴 끈 모양의 털 (흰색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Komondor_delvin.jpg/640px-Komondor_delvin.jpg"
+    },
+    "kuvasz": {
+        "name": "쿠바스",
+        "personality": "용감함, 충성심, 보호 본능, 독립적",
+        "features": "크고 튼튼함, 풍성한 흰색 이중모",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/2-kuvasz.jpg/640px-2-kuvasz.jpg"
+    },
+    "lakeland_terrier": {
+        "name": "레이클랜드 테리어",
+        "personality": "자신감, 활기참, 장난기 많음, 용감함",
+        "features": "작은 체구, 거친 털, V자형 접힌 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/01_Lakeland_Terrier.jpg/640px-01_Lakeland_Terrier.jpg"
+    },
+    "leonberg": {
+        "name": "레온베르거",
+        "personality": "온순함, 애정 많음, 충성심, '온순한 사자'",
+        "features": "매우 큼, 사자 같은 갈기 털, 방수 능력",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Leonberger_male.jpg/640px-Leonberger_male.jpg"
+    },
+    "lhasa": {
+        "name": "라사 압소",
+        "personality": "자신감, 총명함, 경계심, 독립적",
+        "features": "바닥까지 끌리는 긴 털 (눈을 덮음), 작은 체구",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Lhasa_Apso_golden.jpg/640px-Lhasa_Apso_golden.jpg"
+    },
+    "malamute": {
+        "name": "맬러뮤트",
+        "personality": "충성심, 힘이 셈, 장난기 많음, 위엄 있음",
+        "features": "크고 튼튼한 썰매개, 빽빽한 이중모",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Alaskan_Malamute.jpg/640px-Alaskan_Malamute.jpg"
+    },
+    "malinois": {
+        "name": "말리누아 (벨지안 셰퍼드)",
+        "personality": "매우 총명함, 충성심, 보호 본능, 높은 활동량",
+        "features": "짧은 황갈색 털과 검은 마스크, 경찰견/군견",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Grupp_1%2C_BELGISK_VALLHUND%2C_MALINOIS%2C_Krokasmedens_Epic_%2824014622180%29.jpg/640px-Grupp_1%2C_BELGISK_VALLHUND%2C_MALINOIS%2C_Krokasmedens_Epic_%2824014622180%29.jpg"
+    },
+    "mexican_hairless": {
+        "name": "멕시칸 헤어리스 (숄로이츠퀸틀리)",
+        "personality": "조용함, 충성심, 경계심, 애정 많음",
+        "features": "털이 거의 없음 (또는 짧은 털), 따뜻한 피부",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/XoloLarge1.jpg/640px-XoloLarge1.jpg"
+    },
+    "miniature_pinscher": {
+        "name": "미니어처 핀셔",
+        "personality": "활기참, 자신감, 용감함, 장난기 많음",
+        "features": "작은 체구, '경쾌한 걸음걸이', 짧고 매끄러운 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Pinczer_Miniaturowy.jpg/640px-Pinczer_Miniaturowy.jpg"
+    },
+    "miniature_poodle": {
+        "name": "미니어처 푸들",
+        "personality": "매우 총명함, 활발함, 훈련 용이, 알레르기 적음",
+        "features": "곱슬곱슬한 털, 푸들 3종 중 중간 크기",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Tapsi_Miniature_Poodle_Galloping_Extension_Harangi_Coorg_Apr24_A7C_10647.jpg/640px-Tapsi_Miniature_Poodle_Galloping_Extension_Harangi_Coorg_Apr24_A7C_10647.jpg"
+    },
+    "miniature_schnauzer": {
+        "name": "미니어처 슈나우저",
+        "personality": "총명함, 활기참, 친근함, 경계심 (잘 짖음)",
+        "features": "긴 수염과 눈썹, 거친 털, 작은 체구",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Miniature_Schnauzer_in_Tallinn.JPG/640px-Miniature_Schnauzer_in_Tallinn.JPG"
+    },
+    "newfoundland": {
+        "name": "뉴펀들랜드",
+        "personality": "온순함, 애정 많음, 인내심, '유모 개'",
+        "features": "매우 큼, 빽빽한 방수 털, 물갈퀴 발 (수영 잘함)",
+      "image_url": "https://cdn.britannica.com/28/236728-050-CB8B5557/Black-Newfoundland-dog.jpg"
+    },
+    "norfolk_terrier": {
+        "name": "노퍽 테리어",
+        "personality": "용감함, 활기참, 애정 많음, 사교적",
+        "features": "작은 체구, 거친 털, (귀가 접힘 - 노리치와 다름)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Norfolk_terrier_CAC.jpg/640px-Norfolk_terrier_CAC.jpg"
+    },
+    "norwegian_elkhound": {
+        "name": "노르웨이안 엘크하운드",
+        "personality": "용감함, 활기참, 충성심, 독립적",
+        "features": "북유럽 스피츠 타입, 빽빽한 회색 털, 말린 꼬리",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/NorwegianElkGrey1.jpg/640px-NorwegianElkGrey1.jpg"
+    },
+    "norwich_terrier": {
+        "name": "노리치 테리어",
+        "personality": "용감함, 활기참, 애정 많음, 사교적",
+        "features": "작은 체구, 거친 털, (귀가 쫑긋 섬 - 노퍽과 다름)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Norwich_Terrier_2.jpg/640px-Norwich_Terrier_2.jpg"
+    },
+    "old_english_sheepdog": {
+        "name": "올드 잉글리시 시프도그",
+        "personality": "느긋함, 애정 많음, 적응력 좋음, 털 많음",
+        "features": "풍성하고 긴 털 (눈을 덮음), 곰 같은 걸음걸이",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Old_english_sheepdog_Ch_Bobbyclown%27s_Dare_for_More.jpg/640px-Old_english_sheepdog_Ch_Bobbyclown%27s_Dare_for_More.jpg"
+    },
+    "otterhound": {
+        "name": "오터하운드",
+        "personality": "친근함, 활기참, 고집 셈, 후각 뛰어남 (물속)",
+        "features": "거칠고 방수되는 털, 물갈퀴 발, 큰 머리",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Two_otterhounds.jpg/640px-Two_otterhounds.jpg"
+    },
+    "papillon": {
+        "name": "파피용",
+        "personality": "총명함, 활기참, 친근함, 우아함",
+        "features": "나비 모양의 큰 귀, 작고 우아한 체구, 비단결 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Papillon_running.JPG/640px-Papillon_running.JPG"
+    },
+    "pekinese": {
+        "name": "페키니즈",
+        "personality": "용감함, 독립적, 애정 많음, 고집 셈",
+        "features": "사자 같은 갈기 털, 짧은 코, 둥근 눈",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/1AKC_Pekingese_Dog_Show_2011.jpg/640px-1AKC_Pekingese_Dog_Show_2011.jpg"
+    },
+    "pembroke": {
+        "name": "펨브로크 웰시 코기",
+        "personality": "총명함, 활기참, 애정 많음, 외향적",
+        "features": "짧은 꼬리 (또는 없음), 짧은 다리, 긴 몸",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Pembroke_Welsh_Corgi.jpg/640px-Pembroke_Welsh_Corgi.jpg"
+    },
+    "pug": {
+        "name": "퍼그",
+        "personality": "애정 많음, 장난기 많음, 고집 셈, 매력적",
+        "features": "주름진 얼굴, 짧고 눌린 코, 동그랗고 큰 눈, 말린 꼬리",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Mops_oct09_cropped2.jpg/640px-Mops_oct09_cropped2.jpg"
+    },
+    "redbone": {
+        "name": "레드본 쿤하운드",
+        "personality": "활기참, 친근함, 훈련 용이, 뛰어난 후각",
+        "features": "아름다운 붉은색의 짧은 털, 사냥개",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/A_female_redbone-coonhound-1.jpg/640px-A_female_redbone-coonhound-1.jpg"
+    },
+    "rhodesian_ridgeback": {
+        "name": "로디지안 리지백",
+        "personality": "용감함, 충성심, 독립적, 보호 본능",
+        "features": "등에 '리지(ridge)'라고 불리는 역방향 털",
+       "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Grupp_6_RHODESIAN_RIDGEBACK%2C_NO_JV-15_SE_VCH_Kadamo_I%E2%80%99m_In_It_For_The_Gold_%2823920356649%29.jpg/640px-Grupp_6_RHODESIAN_RIDGEBACK%2C_NO_JV-15_SE_VCH_Kadamo_I%E2%80%99m_In_It_For_The_Gold_%2823920356649%29.jpg"
+    },
+    "saint_bernard": {
+        "name": "세인트 버나드",
+        "personality": "온순함, 친근함, 인내심, '구조견'",
+        "features": "매우 큼, 튼튼함, (단모 또는 장모)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/St._Bernard_dog_with_barrel.jpg/640px-St._Bernard_dog_with_barrel.jpg"
+    },
+    "saluki": {
+        "name": "살루키",
+        "personality": "위엄 있음, 내성적, 독립적, 빠름",
+        "features": "매우 날씬하고 우아함, 귀와 꼬리에 깃털 같은 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Red_Smooth_Saluki.jpg/640px-Red_Smooth_Saluki.jpg"
+    },
+    "schipperke": {
+        "name": "스키퍼키",
+        "personality": "자신감, 호기심 많음, 활기참, 경계심 (잘 짖음)",
+        "features": "작은 검은색 견종, '작은 선장' 별명, 여우 닮은 얼굴",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Schipperke_3.jpg/640px-Schipperke_3.jpg"
+    },
+    "scotch_terrier": {
+        "name": "스코티시 테리어",
+        "personality": "독립적, 자신감, 용감함, 고집 셈",
+        "features": "짧은 다리, 긴 주둥이, 독특한 수염과 눈썹, 거친 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/ScottishTerrier.jpg/640px-ScottishTerrier.jpg"
+    },
+    "scottish_deerhound": {
+        "name": "스코티시 디어하운드",
+        "personality": "온순함, 위엄 있음, 친근함, 빠름",
+        "features": "크고 날씬함, 거친 털, '북쪽의 그레이하운드'",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Grupp_10%2C_SKOTSK_HJORTHUND%2C_SEJV-12_SE_UCH_Necesse%E2%80%99s_Ars_Amandi_%2823664806293%29.jpg/640px-Grupp_10%2C_SKOTSK_HJORTHUND%2C_SEJV-12_SE_UCH_Necesse%E2%80%99s_Ars_Amandi_%2823664806293%29.jpg"
+    },
+    "sealyham_terrier": {
+        "name": "실리햄 테리어",
+        "personality": "용감함, 활기참, 장난기 많음, 고집 있음",
+        "features": "짧은 다리, 긴 털 (주로 흰색), 강한 턱",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Sealyham_Terrier_-_Solo.1.jpg/640px-Sealyham_Terrier_-_Solo.1.jpg"
+    },
+    "shetland_sheepdog": {
+        "name": "셔틀랜드 시프도그 (셀티)",
+        "personality": "매우 총명함, 충성심, 활기참, 훈련 용이",
+        "features": "콜리와 닮았으나 크기가 작음, 풍성한 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Berger_des_shetland.jpg/640px-Berger_des_shetland.jpg"
+    },
+    "silky_terrier": {
+        "name": "실키 테리어",
+        "personality": "활기참, 총명함, 호기심 많음, 용감함",
+        "features": "작은 체구, 비단결 같은 긴 털 (청회색과 황갈색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Australian_Silky_Terrier_Alana_Of_Silky%27s_Dream.jpg/640px-Australian_Silky_Terrier_Alana_Of_Silky%27s_Dream.jpg"
+    },
+    "soft-coated_wheaten_terrier": {
+        "name": "소프트 코티드 휘튼 테리어",
+        "personality": "친근함, 활기참, 장난기 많음, 충성심",
+        "features": "부드럽고 물결치는 밀색(wheaten) 털, 알레르기 적음",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Soft-Coated_Wheaten_Terrier.jpg/640px-Soft-Coated_Wheaten_Terrier.jpg"
+    },
+    "staffordshire_bullterrier": {
+        "name": "스태퍼드셔 불테리어",
+        "personality": "용감함, 총명함, 애정 많음 (특히 아이들), 끈기 있음",
+        "features": "근육질의 다부진 체격, 짧은 털, 넓은 머리",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Staffie.jpg/640px-Staffie.jpg"
+    },
+    "standard_poodle": {
+        "name": "스탠더드 푸들",
+        "personality": "매우 총명함, 활발함, 훈련 용이, 우아함",
+        "features": "곱슬곱슬한 털, 푸들 3종 중 가장 큼, 알레르기 적음",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Poodle_Medium_black.jpg/640px-Poodle_Medium_black.jpg"
+    },
+    "standard_schnauzer": {
+        "name": "스탠더드 슈나우저",
+        "personality": "총명함, 활기참, 충성심, 보호 본능",
+        "features": "긴 수염과 눈썹, 거친 털, 슈나우저 3종 중 중간 크기",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Emppumenossa.jpg/640px-Emppumenossa.jpg"
+    },
+    "sussex_spaniel": {
+        "name": "서식스 스패니얼",
+        "personality": "느긋함, 온화함, 충성심, 고집 있음",
+        "features": "짧은 다리, 긴 몸, 풍성한 황금빛 간색 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Sussex_spaniel_t43.jpg/640px-Sussex_spaniel_t43.jpg"
+    },
+    "tibetan_mastiff": {
+        "name": "티베탄 마스티프",
+        "personality": "독립적, 보호 본능 강함, 위엄 있음, 충성심",
+        "features": "매우 큼, 사자 같은 갈기 털, 빽빽한 이중모",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Female_Tibetan_Mastiff.jpg/640px-Female_Tibetan_Mastiff.jpg"
+    },
+    "tibetan_terrier": {
+        "name": "티베탄 테리어",
+        "personality": "총명함, 활기참, 애정 많음, 경계심",
+        "features": "긴 이중모 (눈을 덮음), '눈신발' 같은 넓은 발",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Tibetan_terrier.jpg/640px-Tibetan_terrier.jpg"
+    },
+    "toy_poodle": {
+        "name": "토이 푸들",
+        "personality": "매우 총명함, 활발함, 훈련 용이, 애정 많음",
+        "features": "곱슬곱슬한 털, 푸들 3종 중 가장 작음, 알레르기 적음",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Large_apricot_toy_poodle.jpg/640px-Large_apricot_toy_poodle.jpg"
+    },
+    "toy_terrier": {
+        "name": "토이 테리어 (토이 폭스 테리어)",
+        "personality": "총명함, 활기참, 장난기 많음, 용감함",
+        "features": "매우 작은 체구, 짧고 매끄러운 털 (주로 삼색)",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Toy_Fox_Terrier_2.jpg/640px-Toy_Fox_Terrier_2.jpg"
+    },
+    "vizsla": {
+        "name": "비즐라",
+        "personality": "활기참, 애정 많음, 총명함, '벨크로 독' (붙어있기 좋아함)",
+        "features": "아름다운 황금빛 녹색(golden-rust)의 짧은 털, 근육질",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Wy%C5%BCe%C5%82_w%C4%99gierski_g%C5%82adkow%C5%82osy_500.jpg/640px-Wy%C5%BCe%C5%82_w%C4%99gierski_g%C5%82adkow%C5%82osy_500.jpg"
+    },
+    "walker_hound": {
+        "name": "워커 하운드 (트리잉 워커 쿤하운드)",
+        "personality": "총명함, 활기참, 사교적, 뛰어난 후각",
+        "features": "삼색 털, 날렵한 체형, 사냥개",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Treeing-walker-coonhound-standing.jpg/640px-Treeing-walker-coonhound-standing.jpg"
+    },
+    "weimaraner": {
+        "name": "와이머라너",
+        "personality": "활기참, 용감함, 총명함, 충성심",
+        "features": "독특한 은회색 털, '회색 유령' 별명, 푸른빛 눈동자",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Braque_de_Weimar_femelle_Poil_court.JPG/640px-Braque_de_Weimar_femelle_Poil_court.JPG"
+    },
+    "welsh_springer_spaniel": {
+        "name": "웰시 스프링어 스패니얼",
+        "personality": "활기참, 애정 많음, 충성심, 훈련 용이",
+        "features": "아름다운 붉은색과 흰색 털, 스패니얼 체형",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Welsh_Springer_Spaniel_1.jpg/640px-Welsh_Springer_Spaniel_1.jpg"
+    },
+    "west_highland_white_terrier": {
+        "name": "웨스트 하일랜드 화이트 테리어 (웨스티)",
+        "personality": "자신감, 활기참, 장난기 많음, 용감함",
+        "features": "작은 체구, 빽빽한 흰색 이중모, 뾰족한 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/West_Highland_White_Terrier_Krakow.jpg/640px-West_Highland_White_Terrier_Krakow.jpg"
+    },
+    "whippet": {
+        "name": "휘핏",
+        "personality": "온순함, 조용함 (실내), 폭발적인 스피드 (실외), 애정 많음",
+        "features": "날씬하고 근육질인 S자 곡선 몸매, 짧은 털",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Whippet_2018_6.jpg/640px-Whippet_2018_6.jpg"
+    },
+    "wire-haired_fox_terrier": {
+        "name": "와이어 폭스 테리어",
+        "personality": "활기참, 용감함, 장난기 많음, 지능적",
+        "features": "거칠고 곱슬한 털, V자형 접힌 귀",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/P1030547_%28Medium%29.jpg/640px-P1030547_%28Medium%29.jpg"
+    },
+    "flat": {
+    "name": "플랫 코티드 리트리버",
+    "personality": "낙천적, 친근함, 장난기 많음, '영원한 강아지'",
+    "features": "검은색 또는 적갈색(리버)의 길고 매끄러운 털, 깃털 같은 꼬리와 다리",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Flat_Coated_Retriever_-_black.jpg/640px-Flat_Coated_Retriever_-_black.jpg"
+    }
+}

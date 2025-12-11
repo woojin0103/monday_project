@@ -1,0 +1,290 @@
+{
+  "abyssinian": {
+    "name": "아비시니안",
+    "personality": "지능이 높고 호기심이 왕성함, 활동적, '개냥이'",
+    "features": "틱(Ticked) 무늬, 날씬한 근육질, 큰 귀",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Abyssinian_cat_-_Patricia_%28cropped%29.jpg/640px-Abyssinian_cat_-_Patricia_%28cropped%29.jpg"
+  },
+  "american_bobtail": {
+    "name": "아메리칸 밥테일",
+    "personality": "적응력 뛰어남, 온순함, 여행을 즐기기도 함",
+    "features": "토끼처럼 짧은 꼬리, 뒷다리가 약간 더 김",
+    "image_url": "https://tica.org/wp-content/uploads/2018/08/American-Bobtail-Full-Body_.jpg"
+  },
+  "american_curl": {
+    "name": "아메리칸 컬",
+    "personality": "친근함, 영리함, 평생 장난기 많음",
+    "features": "뒤로 둥글게 말린 귀, 우아한 털",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/American_curl_2.jpg/640px-American_curl_2.jpg"
+  },
+  "american_shorthair": {
+    "name": "아메리칸 쇼트헤어",
+    "personality": "느긋함, 독립적, 건강하고 튼튼함",
+    "features": "둥근 얼굴, 빽빽한 털, 다양한 무늬(클래식 태비)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Jewelkatz_Romeo_Of_Stalker-Bars.jpg/640px-Jewelkatz_Romeo_Of_Stalker-Bars.jpg"
+  },
+  "applehead_siamese": {
+    "name": "애플헤드 샴",
+    "personality": "수다쟁이, 사람을 매우 좋아함, 전통적인 성격",
+    "features": "현대 샴보다 둥근 머리, 포인트 컬러, 근육질",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%A2%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BE%D1%82_%D0%9B%D1%83%D0%BB%D0%B0%D0%BC%D0%B5%D0%B9_%D0%A2%D0%B0%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%2C_%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD_%D0%BC%D0%B8%D1%80%D0%B0_%D0%BF%D0%BE_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5_WCF%2C_%D0%BE%D0%BA%D1%80%D0%B0%D1%81_%D0%B1%D0%BB%D1%8E_%D0%BF%D0%BE%D0%B8%D0%BD%D1%82_01_%28cropped%29.jpg/640px-thumbnail.jpg"
+  },
+  "balinese": {
+    "name": "발리니즈",
+    "personality": "외향적, 호기심 많음, 샴과 비슷하지만 더 우아함",
+    "features": "샴 고양이의 장모종 버전, 깃털 같은 꼬리",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbyn2o2YzhIQ0XaLjpwGoTqPQQhmqKlyiLJw&s"
+  },
+  "bengal": {
+    "name": "벵갈",
+    "personality": "야생성, 에너지가 넘침, 물을 좋아함",
+    "features": "표범 같은 점박이/마블 무늬, 매끄러운 털",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Bengal_-_20150402_22h18_%2810049%29.jpg/640px-Bengal_-_20150402_22h18_%2810049%29.jpg"
+  },
+  "birman": {
+    "name": "버만",
+    "personality": "온순함, 조용함, 질투심이 조금 있음",
+    "features": "파란 눈, 흰색 양말(장갑) 무늬, 부드러운 긴 털",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Birman_red_lynx_point_02.jpg/640px-Birman_red_lynx_point_02.jpg"
+  },
+  "bombay": {
+    "name": "봄베이",
+    "personality": "사교적, 애교 많음, '미니 흑표범'",
+    "features": "뿌리까지 새까만 털, 금색/구리색 눈",
+    "image_url": "https://images.happypet.care/breedFiles/cat/6534c31e0a90cd10a7de7a2b/galleryImages/large_file_1736427474324.webp"
+  },
+  "british_shorthair": {
+    "name": "브리티시 쇼트헤어",
+    "personality": "인내심 강함, 조용하고 느긋함, 독립적",
+    "features": "통통한 볼살, 둥근 눈, 빽빽한 털(주로 청회색)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/British_Shorthair._Female._18_months_old.jpg/640px-British_Shorthair._Female._18_months_old.jpg"
+  },
+  "burmese": {
+    "name": "버미즈",
+    "personality": "사람을 잘 따름, 매력적, 놀이를 좋아함",
+    "features": "근육질, 둥근 머리, 황금색 눈",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg/640px-BurMau_Vega_Star%2C_champagne_burmese_kitten_%28cropped%29.jpg"
+  },
+  "calico": {
+    "name": "삼색이 (칼리코)",
+    "personality": "품종이 아닌 털 무늬, 개체마다 성격 다양함",
+    "features": "흰색, 검은색, 주황색 세 가지 색이 뚜렷함 (주로 암컷)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Calico_cat%2C_-_Assisi%2C_Italy.jpg/640px-Calico_cat%2C_-_Assisi%2C_Italy.jpg"
+  },
+  "cornish_rex": {
+    "name": "코니시 렉스",
+    "personality": "매우 활동적, 장난기 많음, 날렵함",
+    "features": "곱슬곱슬한 짧은 털, 큰 귀, 굽은 등",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Cornish_Rex_-_Gatos_%28cropped%29.jpg/640px-Cornish_Rex_-_Gatos_%28cropped%29.jpg"
+  },
+  "devon_rex": {
+    "name": "데본 렉스",
+    "personality": "요정 같은 외모, 애교 많음, 어깨에 앉는 걸 좋아함",
+    "features": "큰 귀, 짧고 곱슬거리는 털, 작은 체구",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Devon_Rex_Izzy.jpg/640px-Devon_Rex_Izzy.jpg"
+  },
+  "dilute_calico": {
+    "name": "딜루트 칼리코 (연한 삼색)",
+    "personality": "파스텔 톤의 삼색이, 개체마다 성격 다양",
+    "features": "회색, 크림색, 흰색의 부드러운 조화",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Kira%2C_a_tortoise_shell_cat.jpg/640px-Kira%2C_a_tortoise_shell_cat.jpg"
+  },
+  "dilute_tortoiseshell": {
+    "name": "딜루트 토터셸 (연한 카오스)",
+    "personality": "신비로운 매력, 개체마다 성격 다양",
+    "features": "회색과 크림색이 불규칙하게 섞인 무늬",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Dilute_tortoiseshell_feline.jpg/640px-Dilute_tortoiseshell_feline.jpg"
+  },
+  "domestic_long_hair": {
+    "name": "도메스틱 롱헤어 (믹스 장모)",
+    "personality": "다양한 혈통이 섞여 건강하고 성격이 다양함",
+    "features": "긴 털을 가진 믹스묘, 다양한 색상과 무늬",
+    "image_url": "https://consumer-cms.petfinder.com/sites/default/files/images/content/Domestic%20Longhair%20Cat%204.jpg"
+  },
+  "domestic_medium_hair": {
+    "name": "도메스틱 미디엄헤어 (믹스 중장모)",
+    "personality": "다양한 혈통, 적응력이 좋음",
+    "features": "중간 길이의 털, 다양한 색상",
+    "image_url": "https://consumer-cms.petfinder.com/sites/default/files/images/content/DDC%203.jpg"
+  },
+  "domestic_short_hair": {
+    "name": "도메스틱 쇼트헤어 (코숏/믹스 단모)",
+    "personality": "가장 흔하고 건강함, 성격이 매우 다양함",
+    "features": "짧은 털, 전 세계적으로 가장 많은 유형",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw9A0UlsPlsfXsPibaEEbengRdXUGH702j5g&s"
+  },
+  "egyptian_mau": {
+    "name": "이집션 마우",
+    "personality": "충성심 강함, 가장 빠른 고양이, 활발함",
+    "features": "자연 발생 점박이 무늬, 이마의 'M'자, 초록색 눈",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Z6_4PTJaM3Udigb926UZA5NIOFVxuVZSRQ&s"
+  },
+  "exotic_shorthair": {
+    "name": "엑조틱 쇼트헤어",
+    "personality": "게으르고 느긋함, 다정함, '단모 페르시안'",
+    "features": "납작한 코, 둥근 얼굴, 짧고 부드러운 털",
+    "image_url": "https://tica.org/wp-content/uploads/2018/08/Exotic-Shorthair-Full-Body.jpg"
+  },
+  "extra-toes_cat_-_hemingway_polydactyl": {
+    "name": "다지증 고양이 (헤밍웨이 캣)",
+    "personality": "발가락이 많아 물건을 잘 잡음, 호기심 많음",
+    "features": "발가락이 6개 이상인 경우가 많음 (유전적 특징)",
+    "image_url": "https://npr.brightspotcdn.com/dims4/default/8432076/2147483647/strip/true/crop/1024x576+0+95/resize/1200x675!/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fwual%2Ffiles%2F201506%2Fpolydactyl_cat_-_brownpau.jpg"
+  },
+  "havana": {
+    "name": "하바나 브라운",
+    "personality": "호기심 많음, 사람 손길을 좋아함, 영리함",
+    "features": "풍부한 초콜릿색 털, 초록색 눈",
+    "image_url": "https://scrumbles.co.uk/cdn/shop/articles/havana-cat-breed-guide-775843.jpg?v=1748195206"
+  },
+  "himalayan": {
+    "name": "히말라얀",
+    "personality": "페르시안의 온순함 + 샴의 호기심",
+    "features": "페르시안 체형에 샴의 포인트 컬러, 파란 눈",
+    "image_url": "https://moderncat.com/wp-content/uploads/2013/10/Himalayan_AdobeStock_533934217_Ali-Shami-Wirestock-Creators-940x640.jpg"
+  },
+  "japanese_bobtail": {
+    "name": "재패니즈 밥테일",
+    "personality": "노래하듯 우는 목소리, 활발함, 행운의 상징",
+    "features": "짧고 폼폼 같은 꼬리, 뒷다리가 김",
+    "image_url": "https://cdn.shopify.com/s/files/1/0568/0450/7691/files/JapaneseBobtail-Cat-2_600x600.jpg?v=1715355232"
+  },
+  "maine_coon": {
+    "name": "메인쿤",
+    "personality": "거인 신사, 온화함, 지능적, 물을 좋아함",
+    "features": "대형묘, 풍성한 꼬리, 귀 끝의 장식 털",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcGjD0G2W1mIRPYhw67ckxxvUJapnYuI_dw&s"
+  },
+  "manx": {
+    "name": "맹크스",
+    "personality": "헌신적, 사냥 본능, 둥글둥글한 성격",
+    "features": "꼬리가 없거나 매우 짧음, 둥근 체형",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrDb3E0siS2_fExdqzJ8f9lCFVyMGudVRVtQ&s"
+  },
+  "munchkin": {
+    "name": "먼치킨",
+    "personality": "짧은 다리로 빠르게 움직임, 호기심 대장, 사교적",
+    "features": "매우 짧은 다리, 다람쥐 같은 움직임",
+    "image_url": "https://www.zooplus.co.uk/magazine/wp-content/uploads/2018/07/Munchkin-Katze.webp"
+  },
+  "nebelung": {
+    "name": "네벨룽",
+    "personality": "조용하고 내성적, 주인에게 충성함",
+    "features": "러시안 블루의 장모 버전, 은빛 털",
+    "image_url": "https://www.purina.co.uk/sites/default/files/2022-06/Nebelung.jpg?itok=ZCqIBoQb"
+  },
+  "norwegian_forest": {
+    "name": "노르웨이 숲",
+    "personality": "독립적, 나무 타기 선수, 똑똑함",
+    "features": "풍성한 방수 털, 삼각형 얼굴, 튼튼한 체격",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY5tfFUjkgDk62WB9Twbp1NqrGiyrv2DdU4g&s"
+  },
+  "oriental_short_hair": {
+    "name": "오리엔탈 쇼트헤어",
+    "personality": "수다쟁이, 매우 똑똑함, 관심받기 좋아함",
+    "features": "큰 귀, 날렵한 몸매, 다양한 색상과 무늬",
+    "image_url": "https://tica.org/wp-content/uploads/2018/08/Oriental-Shorthair-Full-Body.jpg"
+  },
+  "persian": {
+    "name": "페르시안",
+    "personality": "매우 조용함, 우아함, 털 관리가 필요함",
+    "features": "납작한 코, 길고 풍성한 털, 짧은 다리",
+    "image_url": "https://tica.org/wp-content/uploads/2018/08/Persian-Full-Body.jpg"
+  },
+  "ragamuffin": {
+    "name": "라가머핀",
+    "personality": "매우 순함, 아이들과 잘 어울림, 인형 같음",
+    "features": "렉돌과 비슷하나 다양한 털 색상 허용, 대형묘",
+    "image_url": "https://images.ctfassets.net/qj2yxv39d6ig/1iR62keG0dlmjrhEHXBqAT/c02e10f596010d4769389c9dacc0bbca/ragamuffin-cat.jpg"
+  },
+  "ragdoll": {
+    "name": "렉돌",
+    "personality": "안으면 축 늘어짐(봉제인형), 매우 순함, 사람 좋아함",
+    "features": "파란 눈, 포인트 컬러, 부드러운 털, 대형묘",
+    "image_url": "https://www.burgesspetcare.com/wp-content/uploads/2025/06/All-about-Ragdoll-cats-.jpg"
+  },
+  "russian_blue": {
+    "name": "러시안 블루",
+    "personality": "낯가림이 있으나 주인에겐 애교, 조용함",
+    "features": "은빛이 도는 청회색 털, 에메랄드빛 눈",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSggt9-8aijwKFwMPyiuCVcraL_ZOm-_dYww&s"
+  },
+  "scottish_fold": {
+    "name": "스코티시 폴드",
+    "personality": "동글동글한 성격, 적응력 좋음, 올빼미 같음",
+    "features": "앞으로 접힌 귀, 둥근 얼굴과 눈",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyAfudvqufqEEPuyMXaEBhHXlmzRutJ9pKjA&s"
+  },
+  "siamese": {
+    "name": "샴",
+    "personality": "수다쟁이, 호기심 대장, 질투심, 활동적",
+    "features": "파란 눈, 포인트 컬러(귀/꼬리/발), 날씬함",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHgPl5NZeWrLPrIRDQWX-7pMhOn1DHSm9q-g&s"
+  },
+  "siberian": {
+    "name": "시베리안",
+    "personality": "강인함, 물을 두려워하지 않음, 개냥이 기질",
+    "features": "러시아의 국묘, 풍성한 삼중모, 알레르기 유발 적음",
+    "image_url": "https://www.jadpo.co.uk/cdn-cgi/image/fit=cover,format=auto,width=607,height=420/https://images.ctfassets.net/4cuokmrwdiqv/4J2PQFEIteymSdWPURsK9c/1ce72ffaf8291c51ed9c7c061abdd30a/siberian-cat-breed-page-large-image-2.jpg"
+  },
+  "snowshoe": {
+    "name": "스노우슈",
+    "personality": "사람을 좋아함, 물을 좋아함, 똑똑함",
+    "features": "샴과 비슷하지만 발에 흰 양말 무늬, 얼굴의 V자 무늬",
+    "image_url": "https://cattime.com/wp-content/uploads/sites/14/2014/01/GettyImages-14092724871-e1697677340510.jpg"
+  },
+  "sphynx": {
+    "name": "스핑크스",
+    "personality": "개냥이의 정석, 애교 만점, 추위를 탐",
+    "features": "털이 없음(솜털), 주름진 피부, 큰 귀",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxfre3Rb2rAz8sq7qF28sAr3wsLUrJZu0oZg&s"
+  },
+  "tabby": {
+    "name": "태비 (줄무늬)",
+    "personality": "품종이 아닌 털 무늬, 야생적 매력",
+    "features": "이마의 'M'자 마크, 줄무늬 또는 소용돌이 무늬",
+    "image_url": "https://wopet.com/uploads/admin/image/20250624/cc329e121eac7836ae45fe99c99625ec.png"
+  },
+  "tiger": {
+    "name": "타이거 (고등어 태비)",
+    "personality": "활발하고 건강함, 호랑이 같은 무늬",
+    "features": "전신에 걸친 짙은 줄무늬 (주로 회색/갈색)",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYehGITj-PD8KOrJ1TStVzMU6GBAiy1jnkCw&s"
+  },
+  "tonkinese": {
+    "name": "통키니즈",
+    "personality": "샴의 수다스러움 + 버미즈의 장난기, 사교적",
+    "features": "샴과 버미즈의 교배종, 아쿠아마린 색 눈",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Tonkinese_Cat_-_Leo.jpg/250px-Tonkinese_Cat_-_Leo.jpg"
+  },
+  "torbie": {
+    "name": "토비 (카오스 태비)",
+    "personality": "토터셸의 까칠함 + 태비의 활발함",
+    "features": "토터셸(얼룩) 바탕에 태비(줄무늬)가 섞임",
+    "image_url": "https://i.redd.it/is-my-cat-a-dilute-torbie-v0-obv3wykcn94b1.jpg?width=3453&format=pjpg&auto=webp&s=cfebcdb0b0625e4965a88ae0dd2c05d3daf977ed"
+  },
+  "tortoiseshell": {
+    "name": "토터셸 (카오스)",
+    "personality": "자기주장이 강함('토티튜드'), 충성심, 주로 암컷",
+    "features": "검은색과 주황색이 불규칙하게 섞인 무늬",
+    "image_url": "https://www.catster.com/wp-content/uploads/2024/03/tortoiseshell-cat-sitting-near-stairs_Nafia-Haseen-Shutterstock.jpg"
+  },
+  "turkish_angora": {
+    "name": "터키시 앙고라",
+    "personality": "우아함, 영리함, 한 사람에게 애착을 가짐",
+    "features": "흰색 긴 털, 오드아이(눈 색 다름)가 많음",
+    "image_url": "/static/images/turkish_angora.jpg"
+  },
+  "turkish_van": {
+    "name": "터키시 반",
+    "personality": "수영하는 고양이, 활발함, 장난기 많음",
+    "features": "몸은 흰색, 머리와 꼬리에만 색깔 무늬",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQdKJZsGg4L-WhemlGxZ3_1FVd2u1Oll6kPA&s"
+  },
+  "tuxedo": {
+    "name": "턱시도",
+    "personality": "신사 같거나 엉뚱함, 품종이 아닌 털 무늬",
+    "features": "검은 몸에 흰 가슴과 발 (턱시도 입은 듯함)",
+    "image_url": "https://cdn.mos.cms.futurecdn.net/k7siDBSny2CZMFwFVWjKYj.jpg"
+  }
+}
